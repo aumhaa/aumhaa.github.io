@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>modGrid</title>
+<meta name="description" content="modGrid: an iPad grid controller for Ableton Live, with its Remote Script, Mac Bridge and Max for Live devices.">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header><a class="home" href="../">aumhaa</a><nav><a href="./">modGrid</a><a href="guide/">Guide</a></nav></header>
+<main>
+<h1>modGrid</h1>
+<p class="lead">A grid controller for Ableton Live on your iPad.</p>
+
+<p>modGrid turns an iPad into a surface for Live: an 8 x 8 grid with a key row, dials and transport, laid out by Live itself through the ModGrid Remote Script. Play scales and drum racks with per-note pitch bend and slide (MPE), launch clips and scenes, mix, control devices, step-sequence notes into clips, and play Max for Live devices that take over the grid.</p>
+
+<p>modGrid has three parts:</p>
+<ul>
+<li><strong>The modGrid app</strong> on your iPad: the surface you play.</li>
+<li><strong>The ModGrid Remote Script</strong> in Ableton Live: it tells the app what to show and turns your presses into Live actions.</li>
+<li><strong>modGrid Bridge</strong> (optional), a small menu-bar app for your Mac: it carries MIDI between the iPad and Live over your network or a cable. Without it, modGrid works over a USB cable, Network MIDI or Bluetooth MIDI.</li>
+</ul>
+
+<h2 id="beta">Beta 1</h2>
+<div class="panel">
+<p>Beta 1 is <strong>by invitation</strong>. It comes with two Max for Live devices, <strong>hex2</strong> (a 16-voice step sequencer) and <strong>Connector</strong> (MIDI routing between tracks, devices and ports).</p>
+<p><strong>Beta 1 ends on 28 February 2027.</strong> After that day the devices stop working, and the app stops when its TestFlight build expires. A later beta replaces them.</p>
+</div>
+
+<h2 id="download">Download (beta 1)</h2>
+<p>The iPad app comes through <strong>TestFlight</strong>: follow the link in your invitation email on your iPad.</p>
+<p>Everything for the Mac (modGrid Bridge, the ModGrid Remote Script and the devices) is one download, a <code>.dmg</code> on the releases page:</p>
+<p><a class="button" href="https://github.com/aumhaa/modgrid-releases/releases">modGrid releases</a></p>
+<p>Each beta is a release there, with its notes. Take the newest.</p>
+
+<h2 id="requirements">What you need</h2>
+<ul>
+<li><strong>Ableton Live 12</strong> (the current release) or the <strong>Live 13 beta</strong>. Live 11 is not supported.</li>
+<li><strong>Max for Live</strong> for the devices (Live Suite includes it).</li>
+<li><strong>An iPad on iPadOS 17 or later</strong>, with the TestFlight app.</li>
+<li><strong>A Mac</strong> running Live; the Bridge needs macOS 13 or later.</li>
+</ul>
+
+<h2 id="install">Install, in short</h2>
+<ol>
+<li>Install the app from TestFlight.</li>
+<li>Open the <code>.dmg</code>. Drag <strong>modGrid Bridge</strong> into Applications (optional).</li>
+<li>Quit Live and copy the <code>ModGrid</code> folder into <code>~/Music/Ableton/User Library/Remote Scripts/</code>. Start Live.</li>
+<li>In Live's Settings &gt; Link, Tempo &amp; MIDI, choose <strong>ModGrid</strong> as a Control Surface, with your iPad's port as its input and output.</li>
+<li>Drag <strong>hex2</strong> or <strong>Connector</strong> onto a MIDI track.</li>
+</ol>
+<p>The <a href="guide/">user guide</a> has every step, the settings for each connection, and everything the surface does. The same guide is in the app, under Settings &gt; About.</p>
+</main>
+<footer>modGrid © aumhaa, all rights reserved. The open-source code it uses is listed, with its licences, in the app (Settings &gt; About &gt; licences).</footer>
+</body>
+</html>
